@@ -1,6 +1,6 @@
 // При ЛЮБОМ обновлении файлов (в т.ч. звуков) увеличьте номер версии,
 // иначе телефон продолжит показывать старую версию из кэша.
-const CACHE_NAME = 'interval-timer-v2';
+const CACHE_NAME = 'interval-timer-v3';
 const ASSETS = [
   './',
   './index.html',
